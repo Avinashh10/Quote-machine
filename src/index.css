@@ -1,0 +1,80 @@
+/* Background takes full page */
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background-color 0.5s ease;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Quote container */
+.quote-box {
+  background: #fff;
+  color: #333;
+  max-width: 600px;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.5s ease;
+}
+
+/* Quote text */
+.quote-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin: 1rem 0;
+}
+
+/* Quote author */
+.quote-author {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+/* Icons */
+.quote-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  margin-top: 30px;
+}
+
+.twitter-icon {
+  font-size: 1.5rem;
+  margin-left: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+  color: #fff;
+  padding: 9px;
+  border-radius:5px;
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:5px;
+    gap:5px;
+    
+}
+
+.icon{
+    display: flex;
+    padding:30px;
+    gap: 2px;
+}
+
+/* Button */
+.new-quote {
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
